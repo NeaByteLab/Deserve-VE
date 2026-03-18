@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  {{> partials/head.dve }}
+</head>
+<body class="d-flex flex-column min-vh-100">
+  {{> partials/header.dve }}
+  <div class="main-wrap">
+    <div class="container py-4">
+      <nav aria-label="breadcrumb">
+        <ol class="breadcrumb">
+          <li class="breadcrumb-item active" aria-current="page">Home</li>
+        </ol>
+      </nav>
+      <div class="card bg-primary text-white mb-4">
+        <div class="card-body p-4">
+          <h1 class="card-title h4 mb-2">Lorem ipsum dolor</h1>
+          <p class="card-text mb-0 opacity-90">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam.</p>
+        </div>
+      </div>
+      <div class="row g-3 mb-4">
+        <div class="col-md-4">
+          <div class="card h-100 shadow-sm">
+            <div class="card-header bg-light fw-semibold">Sit amet</div>
+            <div class="card-body">
+              <p class="card-text small mb-0">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Pellentesque habitant morbi tristique senectus.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card h-100 shadow-sm">
+            <div class="card-header bg-light fw-semibold">Consectetur</div>
+            <div class="card-body">
+              <p class="card-text small mb-0">Vestibulum tortor quam, feugiat vitae, ultricies eget, tempor sit amet, ante. Donec eu libero sit amet quam egestas semper.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card h-100 shadow-sm">
+            <div class="card-header bg-light fw-semibold">Adipiscing</div>
+            <div class="card-body">
+              <p class="card-text small mb-0">Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="card shadow-sm mb-4">
+        <div class="card-header bg-light fw-semibold">Eiusmod tempor</div>
+        <div class="card-body p-0">
+          <div class="table-responsive">
+            <table class="table table-striped table-hover mb-0">
+              <thead class="table-light">
+                <tr>
+                  <th>Lorem</th>
+                  <th>Ipsum</th>
+                  <th>Dolor</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr><td>Consectetur</td><td>Adipiscing</td><td>Elit</td></tr>
+                <tr><td>Sed do</td><td>Eiusmod</td><td>Tempor</td></tr>
+                <tr><td>Incididunt</td><td>Labore</td><td>Dolore</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+      <div class="row g-3 mb-4">
+        <div class="col-lg-6">
+          <div class="alert alert-info mb-0" role="alert">
+            <strong>Lorem:</strong> ipsum dolor sit amet, consectetur adipiscing elit. Quisque rutrum.
+          </div>
+        </div>
+        <div class="col-lg-6">
+          <div class="card shadow-sm">
+            <div class="card-body">
+              <h2 class="h6 text-uppercase text-muted mb-2">Aenean eu leo</h2>
+              <ul class="list-group list-group-flush">
+                <li class="list-group-item px-0">Pellentesque habitant morbi</li>
+                <li class="list-group-item px-0">Tristique senectus et netus</li>
+                <li class="list-group-item px-0">Malesuada fames ac turpis</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="card shadow-sm">
+        <div class="card-body">
+          <h2 class="h6 text-uppercase text-muted mb-3">Progression</h2>
+          <p class="small text-muted mb-1">Lorem ipsum — 70%</p>
+          <div class="progress mb-3" style="height: 8px;">
+            <div class="progress-bar" role="progressbar" style="width: 70%"></div>
+          </div>
+          <p class="small text-muted mb-1">Dolor sit amet — 45%</p>
+          <div class="progress mb-0" style="height: 8px;">
+            <div class="progress-bar bg-success" role="progressbar" style="width: 45%"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  {{> partials/footer.dve }}
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

@@ -1,0 +1,9 @@
+{
+  "imports": {
+    "@neabyte/deserve": "jsr:@neabyte/deserve@^0.9.0"
+  },
+  "tasks": {
+    "start": "deno run --allow-net --allow-read main.ts",
+    "dev": "deno run --watch --allow-net --allow-read main.ts"
+  }
+}

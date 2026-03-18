@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  {{> partials/head.dve }}
+</head>
+<body class="d-flex flex-column min-vh-100">
+  {{> partials/header.dve }}
+  <div class="main-wrap">
+    <div class="container py-4">
+      <nav aria-label="breadcrumb">
+        <ol class="breadcrumb">
+          <li class="breadcrumb-item"><a href="/">Home</a></li>
+          <li class="breadcrumb-item active" aria-current="page">Hello</li>
+        </ol>
+      </nav>
+      <div class="card shadow-sm mb-4">
+        <div class="card-body p-4">
+          <h1 class="card-title h4 mb-3">Hello</h1>
+          <p class="card-text mb-0">Hello {{ name }}.</p>
+        </div>
+      </div>
+      <div class="row g-3 mb-4">
+        <div class="col-md-4">
+          <div class="card shadow-sm">
+            <div class="card-body">
+              <h2 class="h6 text-muted">Lorem</h2>
+              <p class="small mb-0">Ipsum dolor sit amet, consectetur adipiscing elit. Pellentesque habitant.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card shadow-sm">
+            <div class="card-body">
+              <h2 class="h6 text-muted">Ipsum</h2>
+              <p class="small mb-0">Vestibulum tortor quam, feugiat vitae, ultricies eget, tempor sit amet.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card shadow-sm">
+            <div class="card-body">
+              <h2 class="h6 text-muted">Dolor</h2>
+              <p class="small mb-0">Duis aute irure dolor in reprehenderit in voluptate velit esse cillum.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="card shadow-sm mb-4">
+        <div class="card-header bg-light">Sit amet</div>
+        <div class="card-body p-0">
+          <ul class="list-group list-group-flush">
+            <li class="list-group-item">Consectetur adipiscing elit</li>
+            <li class="list-group-item">Sed do eiusmod tempor</li>
+            <li class="list-group-item">Incididunt ut labore</li>
+          </ul>
+        </div>
+      </div>
+      <div class="table-responsive mb-4">
+        <table class="table table-hover">
+          <thead class="table-light">
+            <tr>
+              <th>Lorem</th>
+              <th>Ipsum</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>Dolor sit</td><td>Amet</td></tr>
+            <tr><td>Eiusmod</td><td>Tempor</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="alert alert-info mb-0" role="alert">
+        Lorem ipsum dolor sit amet, consectetur adipiscing elit. Quisque rutrum aenean imperdiet.
+      </div>
+    </div>
+  </div>
+  {{> partials/footer.dve }}
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

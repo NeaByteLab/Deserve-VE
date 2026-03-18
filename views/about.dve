@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  {{> partials/head.dve }}
+</head>
+<body class="d-flex flex-column min-vh-100">
+  {{> partials/header.dve }}
+  <div class="main-wrap">
+    <div class="container py-4">
+      <nav aria-label="breadcrumb">
+        <ol class="breadcrumb">
+          <li class="breadcrumb-item"><a href="/">Home</a></li>
+          <li class="breadcrumb-item active" aria-current="page">About</li>
+        </ol>
+      </nav>
+      <div class="card shadow-sm mb-4">
+        <div class="card-body p-4">
+          <h1 class="card-title h4 mb-3">About</h1>
+          <p class="card-text">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas.</p>
+          {{#if showExtra}}
+          <p class="card-text">Vestibulum tortor quam, feugiat vitae, ultricies eget, tempor sit amet, ante. Donec eu libero sit amet quam egestas semper. Aenean ultricies mi vitae est.</p>
+          {{else}}
+          <p class="card-text text-muted">No additional copy.</p>
+          {{/if}}
+        </div>
+      </div>
+      <div class="row g-3 mb-4">
+        <div class="col-md-6">
+          <div class="card border-primary h-100">
+            <div class="card-header bg-primary text-white">Lorem</div>
+            <div class="card-body">
+              <p class="card-text small">Maecenas sed diam eget risus varius blandit sit amet non magna. Cum sociis natoque penatibus et magnis dis parturient montes.</p>
+            </div>
+            <div class="card-footer bg-light small text-muted">Nascetur ridiculus mus</div>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div class="card border-success h-100">
+            <div class="card-header bg-success text-white">Ipsum</div>
+            <div class="card-body">
+              <p class="card-text small">Vestibulum id ligula porta felis euismod semper. Cras justo odio, dapibus ac facilisis in, egestas eget quam.</p>
+            </div>
+            <div class="card-footer bg-light small text-muted">Nullam id dolor</div>
+          </div>
+        </div>
+      </div>
+      <div class="card shadow-sm mb-4">
+        <div class="card-header bg-light d-flex justify-content-between align-items-center">
+          <span class="fw-semibold">Dolor sit amet</span>
+          <span class="badge bg-secondary">3</span>
+        </div>
+        <ul class="list-group list-group-flush">
+          <li class="list-group-item d-flex justify-content-between">Consectetur adipiscing <span class="badge bg-primary">Lorem</span></li>
+          <li class="list-group-item d-flex justify-content-between">Pellentesque habitant <span class="badge bg-success">Ipsum</span></li>
+          <li class="list-group-item d-flex justify-content-between">Tristique senectus <span class="badge bg-warning text-dark">Dolor</span></li>
+        </ul>
+      </div>
+      <div class="table-responsive mb-4">
+        <table class="table table-bordered">
+          <thead class="table-dark">
+            <tr>
+              <th>Fames</th>
+              <th>Turpis</th>
+              <th>Egestas</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>Vestibulum tortor</td><td>Quam feugiat</td><td>Ultricies eget</td></tr>
+            <tr><td>Tempor sit amet</td><td>Ante donec</td><td>Libero sit</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="alert alert-warning mb-0" role="alert">
+        Lorem ipsum dolor sit amet, consectetur adipiscing elit. Etiam porta sem malesuada magna mollis euismod.
+      </div>
+    </div>
+  </div>
+  {{> partials/footer.dve }}
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
