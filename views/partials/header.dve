@@ -5,12 +5,25 @@
       <span class="navbar-toggler-icon"></span>
     </button>
     <div class="collapse navbar-collapse" id="nav">
-      <ul class="navbar-nav ms-auto">
+      <ul class="navbar-nav me-auto">
         <li class="nav-item"><a class="nav-link" href="/">Home</a></li>
         <li class="nav-item"><a class="nav-link" href="/dashboard">Dashboard</a></li>
         <li class="nav-item"><a class="nav-link" href="/about">About</a></li>
         <li class="nav-item"><a class="nav-link" href="/items">Items</a></li>
         <li class="nav-item"><a class="nav-link" href="/hello">Hello</a></li>
+      </ul>
+      <ul class="navbar-nav ms-auto">
+        {{#if session}}
+        <li class="nav-item"><a class="nav-link" href="/account">Account</a></li>
+        <li class="nav-item">
+          <form method="post" action="/logout" class="d-inline">
+            <button class="btn btn-sm btn-outline-light" type="submit">Logout</button>
+          </form>
+        </li>
+        {{else}}
+        <li class="nav-item"><a class="nav-link" href="/login">Login</a></li>
+        <li class="nav-item"><a class="nav-link" href="/signup">Sign Up</a></li>
+        {{/if}}
       </ul>
     </div>
   </div>
