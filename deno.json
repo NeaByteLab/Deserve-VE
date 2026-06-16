@@ -1,9 +1,34 @@
 {
+  "fmt": {
+    "exclude": ["docs/"],
+    "bracePosition": "sameLine",
+    "indentWidth": 2,
+    "lineWidth": 100,
+    "proseWrap": "preserve",
+    "semiColons": false,
+    "singleBodyPosition": "nextLine",
+    "singleQuote": true,
+    "spaceAround": false,
+    "spaceSurroundingProperties": true,
+    "trailingCommas": "never",
+    "useBraces": "always",
+    "useTabs": false
+  },
+  "lint": {
+    "include": ["src/"],
+    "rules": {
+      "tags": ["fresh", "jsr", "jsx", "react", "recommended", "workspace"],
+      "exclude": ["no-console", "no-external-import", "prefer-ascii", "prefer-primordials"]
+    }
+  },
   "imports": {
-    "@neabyte/deserve": "jsr:@neabyte/deserve@^0.9.0"
+    "@neabyte/deserve": "jsr:@neabyte/deserve@^0.14.0",
+    "@routes/": "./routes/",
+    "@schemas/": "./schemas/",
+    "@views/": "./views/"
   },
   "tasks": {
-    "start": "deno run --allow-net --allow-read main.ts",
-    "dev": "deno run --watch --allow-net --allow-read main.ts"
+    "start": "deno run --allow-net --allow-read --allow-env main.ts",
+    "dev": "deno run --watch --allow-net --allow-read --allow-env main.ts"
   }
 }
