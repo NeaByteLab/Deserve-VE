@@ -1,8 +1,15 @@
 import type { Context } from '@neabyte/deserve'
 
+/**
+ * Render the dashboard page.
+ * @description Sends stats, activities, and features.
+ * @param ctx - Request context instance
+ * @returns Rendered dashboard page response
+ */
 export async function GET(ctx: Context) {
-  return await ctx.render('dashboard.dve', {
+  return await ctx.render('dashboard', {
     title: 'Dashboard · Deserve-VE',
+    session: ctx.getState('session' as never),
     year: new Date().getFullYear(),
     subtitle: 'Sample stats and activity.',
     stats: [
